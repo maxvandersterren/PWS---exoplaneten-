@@ -283,12 +283,6 @@ footer hr {
     font-size: 0.9rem;
 }
 
-@media (max-width: 768px) {
-
-    header {
-        padding: 40px 15px;
-    }
-
     .titel {
         font-size: clamp(24px, 7vw, 40px);
         letter-spacing: 2px;
@@ -328,4 +322,29 @@ footer hr {
     margin-top: 10px;
     font-size: 14px;
     color: #a8cce0;
+}
+@media (max-width: 768px) {
+
+    header {
+        padding: 40px 15px;
+    }
+
+    .titel {
+        font-size: clamp(24px, 7vw, 40px);
+        letter-spacing: 2px;
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+    }
+
+    .subtitel {
+        font-size: 1.4rem;
+    }
+
+    .omschrijving {
+        font-size: 1rem;
+    }
+
+    .kaart {
+        padding: 20px;
+    }
 }
