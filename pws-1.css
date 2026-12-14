@@ -1,0 +1,315 @@
+/* Opmaak van de PWS-website */
+/* De onderdelen staan in dezelfde volgorde als op de pagina. */
+
+/* Basis */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: white;
+    background: linear-gradient( 135deg, #071026, #0b1f3a, #102d54 );
+    min-height: 100vh;
+    line-height: 1.7;
+}
+
+/* Bovenkant van de pagina */
+header {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: white;
+    text-align: center;
+}
+
+.hero {
+    max-width: 900px;
+    margin: auto;
+}
+
+.titel {
+    font-size: 5rem;
+    font-weight: 900;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    background: linear-gradient( 90deg, #00d4ff, #6edbff, white );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    text-shadow: 0 0 40px rgba(0,212,255,0.3);
+}
+
+.ondertitel {
+    color: #86d7ff;
+    font-size: 1.1rem;
+}
+
+.subtitel {
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.omschrijving {
+    font-size: 1.1rem;
+    color: #bcdcff;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Inhoud en kaarten */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px 60px;
+}
+
+.kaart {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+}
+
+.kaart h2 {
+    color: #6edbff;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax(250px,1fr) );
+    gap: 20px;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.grid2 .kaart {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+.factor {
+    background: rgba( 255, 255, 255, 0.05 );
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.factor h3 {
+    color: #86d7ff;
+    margin-bottom: 10px;
+}
+
+.factor span {
+    display: block;
+    margin-top: 15px;
+    color: #6edbff;
+    font-weight: bold;
+}
+
+.factor:hover {
+    transform: translateY(-5px);
+    background: rgba( 255, 255, 255, 0.10 );
+}
+
+.factor:hover span {
+    color: white;
+}
+
+/* Tekst, lijsten en tabellen */
+ul {
+    margin-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+th {
+    background: #1088d4;
+    color: white;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid rgba( 255, 255, 255, 0.1 );
+    text-align: center;
+}
+
+td {
+    background: rgba( 255, 255, 255, 0.04 );
+}
+
+/* Code en knoppen */
+.code {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background: #000814;
+    border-left: 5px solid #00b4ff;
+    padding: 18px;
+    border-radius: 10px;
+    font-family: Consolas, monospace;
+    color: #00ff88;
+}
+
+button {
+    background: linear-gradient( 45deg, #00a2ff, #3fd4ff );
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.terug-container {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.terug-knop {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient( 90deg, #008cff, #00cfff );
+    transition: 0.3s;
+}
+
+.terug-knop:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba( 0, 180, 255, 0.5 );
+}
+
+.grote-knop {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 18px 35px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    border-radius: 14px;
+    background: linear-gradient( 90deg, #008cff, #00d7ff );
+    box-shadow: 0 0 20px rgba( 0, 180, 255, 0.4 );
+    transition: 0.3s;
+}
+
+.grote-knop:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 35px rgba( 0, 180, 255, 0.7 );
+    color: white;
+}
+
+/* Onderkant van de pagina */
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    color: #86d7ff;
+    margin-top: 80px;
+    background-color: rgba( 0, 0, 0, 0.35 );
+    border-top: 1px solid rgba( 255, 255, 255, 0.1 );
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax(220px,1fr) );
+    gap: 30px;
+}
+
+.footer-grid h3 {
+    color: #6edbff;
+    margin-bottom: 10px;
+}
+
+.footer-grid p {
+    color: #c8dbec;
+    margin-bottom: 5px;
+}
+
+footer hr {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border: none;
+    height: 1px;
+    background: rgba( 255, 255, 255, 0.1 );
+}
+
+.copyright {
+    text-align: center;
+    color: #86d7ff;
+    font-size: 0.9rem;
+}
+
+/* Aanpassingen voor kleinere schermen */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .kaart {
+        padding: 20px;
+    }
+}
+
+.grafiek {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.grafiek img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.grafiek figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #a8cce0;
+}
