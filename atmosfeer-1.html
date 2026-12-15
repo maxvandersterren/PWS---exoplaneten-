@@ -113,25 +113,156 @@
 
             <section class="kaart">
                 <h3>Invloed van de optische dikte</h3>
+                <p>
+De optische dikte bepaalt hoeveel infrarode straling door een atmosfeer wordt geabsorbeerd. Als de optische dikte laag is, wordt er veel straling doorgelaten. Wanneer de optische dikte groter wordt, wordt er steeds minder straling rechtstreeks doorgelaten.
 
-                <!-- Voeg hier later de resultaattekst toe -->
+Dit verband wordt beschreven door de wet van Beer-Lambert: <br><br>
 
+I = I₀ x e^⁻τ<br><br>
+
+Bij een optische dikte van 0 wordt alle oorspronkelijke straling doorgelaten. Bij een optische dikte van 1 wordt nog ongeveer 36,8% van de oorspronkelijke straling doorgelaten.<br><br>
+
+Tabel 4. Doorgelaten fractie infrarode straling bij verschillende optische diktes.
+
+        <table>
+            <tr>
+                <th>Optische dikte (τ)</th>
+                <th>Doorgelaten straling (%)</th>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>100,0</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>36,8</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>13,5</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>5,0</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>0,7</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>0,005</td>
+            </tr>
+            <tr>
+                <td>20</td>
+                <td>Minder dan 0,001</td>
+            </tr>
+
+</table><br><br>
+
+
+Uit tabel 4 blijkt dat de hoeveelheid rechtstreeks doorgelaten infrarode straling exponentieel afneemt wanneer de optische dikte groter wordt.
+
+Dit betekent niet dat alle geabsorbeerde energie in de atmosfeer blijft. De atmosfeer kan de opgenomen energie namelijk ook opnieuw uitstralen, zowel richting het oppervlak als richting de ruimte.<br><br>
+
+De wet van Beer-Lambert beschrijft alleen de rechtstreekse doorgang van straling. Om de invloed op de oppervlaktetemperatuur te onderzoeken, gebruiken we daarom het grijze atmosfeermodel.
+               </p> 
             </section>
 
             <section class="kaart">
                 <h3>Invloed op de oppervlaktetemperatuur</h3>
+                <p>
+                      
+Om alleen de invloed van de optische dikte te onderzoeken, houden we de evenwichtstemperatuur constant op 254,6 K. Dit is de berekende evenwichtstemperatuur bij een afstand van 1,0 AE en een Bond-albedo van 0,30.
+Alleen de optische dikte wordt veranderd. Met het grijze atmosfeermodel berekenen we de geschatte oppervlaktetemperatuur: <br><br>
+Tₛ = Teq x [¾ x (τ + 2/3)]^(1/4) <br><br>
+<table>
+    <tr>
+        <th>Optische dikte (τ)</th>
+        <th>Geschatte oppervlaktetemperatuur (°K)</th>
+        <th>Geschatte oppervlaktetemperatuur (°C)</th>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>254,6</td>
+        <td>-18,5</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>269,2</td>
+        <td>-4,0</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>288,1</td>
+        <td>14,9</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>302,8</td>
+        <td>29,6</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>365,5</td>
+        <td>92,4</td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>428,2</td>
+        <td>155,0</td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td>471,3</td>
+        <td>198,2</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>505,1</td>
+        <td>232,0</td>
+    </tr>
+</table>
 
-                <!-- Voeg hier later de resultaattekst toe -->
+Bij τ = 0 is de oppervlaktetemperatuur gelijkgesteld aan de evenwichtstemperatuur. Bij positieve optische diktes is het grijze atmosfeermodel gebruikt.
+Uit tabel 5 blijkt dat de geschatte oppervlaktetemperatuur vanaf τ = 1 stijgt wanneer de optische dikte groter wordt.
+Bij τ = 1 bedraagt de temperatuur -4,0 °C en bij τ = 5 ongeveer 92,4 °C.
+<br><br>
+Figuur 4. Verband tussen de optische dikte en de geschatte oppervlaktetemperatuur.
+<figure class="grafiek">
+                     <img src="Afbeelding4.png" alt="Verband tussen de optische dikte en de geschatte oppervlaktetemperatuur">
 
-                <!-- Voeg hier later de grafiek toe -->
+                        <figcaption>
+                            Figuur 4: Verband tussen de optische dikte en de geschatte oppervlaktetemperatuur
+                        </figcaption>
+</figure> <br><br>
+De grafiek laat geen lineair verband zien. De temperatuur blijft stijgen wanneer de optische dikte groter wordt, maar de stijging wordt geleidelijk minder sterk.
+Om de invloed van de optische dikte duidelijker te maken, vergelijken we τ = 1 en τ = 5. <br>
+Het temperatuurverschil bedraagt:<br><br>
+92,4 - (-4,0) = 96,4 °C<br><br>
+Binnen het gebruikte model zorgt een vergroting van de optische dikte van 1 naar 5 dus voor een temperatuurstijging van ongeveer 96,4 °C, terwijl de overige factoren constant blijven.
+  
+                </p>
 
             </section>
 
             <section class="kaart">
-                <h3>Analyse van de resultaten</h3>
-
-                <!-- Voeg hier later de analyse toe -->
-
+                <h3>Analyse van de resultaten</h3>             
+Uit de berekeningen blijkt dat de optische dikte een duidelijke invloed heeft op de geschatte oppervlaktetemperatuur van een planeet.
+Volgens de wet van Beer-Lambert neemt de rechtstreeks doorgelaten infrarode straling exponentieel af wanneer de optische dikte groter wordt.
+Bij een optische dikte van 1 wordt ongeveer 36,8% van de oorspronkelijke straling rechtstreeks doorgelaten. Bij een optische dikte van 3 is dit nog ongeveer 5,0%.
+Een grotere optische dikte zorgt er dus voor dat een groter gedeelte van de infrarode straling door de atmosfeer wordt geabsorbeerd. Deze energie kan vervolgens opnieuw worden uitgestraald.<br><br>
+Uit het grijze atmosfeermodel blijkt dat een grotere optische dikte bij een gelijkblijvende evenwichtstemperatuur leidt tot een hogere geschatte oppervlaktetemperatuur.
+De stijging is niet lineair, omdat de oppervlaktetemperatuur afhankelijk is van de vierde machtswortel van de factor waarin de optische dikte voorkomt.
+Ook blijkt dat het verschil tussen de evenwichtstemperatuur en de oppervlaktetemperatuur groter wordt wanneer de optische dikte toeneemt.
+Bij τ = 1,52 bedraagt de oppervlaktetemperatuur 14,9 °C, terwijl de evenwichtstemperatuur -18,6 °C is.
+Het verschil bedraagt:<br><br>
+14,9 - (-18,6) = 33,5 °C<br><br>
+Bij τ = 2 bedraagt dit verschil:<br><br>
+29,6 - (-18,6) = 48,2 °C<br><br>
+De resultaten laten zien dat de atmosfeer een belangrijke invloed heeft op de omstandigheden aan het oppervlak van een planeet.
+Een planeet die weinig straling ontvangt, kan door een sterker broeikaseffect toch een relatief hoge oppervlaktetemperatuur hebben.
+Een hogere temperatuur betekent echter niet automatisch dat de omstandigheden gunstiger worden voor vloeibaar water. Ook de atmosferische druk speelt hierbij een belangrijke rol
             </section>
 
         </div>
