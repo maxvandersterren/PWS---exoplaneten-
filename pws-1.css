@@ -283,25 +283,6 @@ footer hr {
     font-size: 0.9rem;
 }
 
-    .titel {
-        font-size: clamp(24px, 7vw, 40px);
-        letter-spacing: 2px;
-        line-height: 1.2;
-        overflow-wrap: anywhere;
-    }
-
-    .subtitel {
-        font-size: 1.4rem;
-    }
-
-    .omschrijving {
-        font-size: 1rem;
-    }
-
-    .kaart {
-        padding: 20px;
-    }
-}
 
 .grafiek {
     width: 100%;
@@ -323,6 +304,7 @@ footer hr {
     font-size: 14px;
     color: #a8cce0;
 }
+
 @media (max-width: 768px) {
 
     header {
@@ -347,4 +329,26 @@ footer hr {
     .kaart {
         padding: 20px;
     }
+}
+/* Tabellen geschikt maken voor mobiel */
+.tabel-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.tabel-container table {
+    min-width: 500px;
+    border-collapse: collapse;
+}
+
+/* Voorkom dat informatievakken buiten beeld komen */
+.grid2 {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.grid2 .kaart {
+    min-width: 0;
+    max-width: 100%;
 }

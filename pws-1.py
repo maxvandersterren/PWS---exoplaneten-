@@ -30,7 +30,7 @@ def bereken(lichtkracht, afstand, albedo, massa, straal, druk, tau, molecuulmass
     sterflux = ZONNEFLUX * lichtkracht / afstand**2
     # Evenwichtstemperatuur: zonder broeikaseffect.
     teq = (sterflux * (1 - albedo) / (4 * SIGMA))**.25
-    # Grijs atmosfeermodel uit het theoretisch kader (Eddington).
+    # Grijs atmosfeermodel uit het theoretisch kader.
     # Bij geen atmosfeer of tau = 0 nemen we Ts = Teq.
     if druk == 0 or tau == 0:
         ts = teq
@@ -58,7 +58,7 @@ def watercontrole(temperatuur_k, druk_bar):
     return 'Boven 100 graden: geen betrouwbare uitspraak met deze test.'
 
 
-st.set_page_config(page_title='PWS Exoplaneten', page_icon='🪐', layout='wide')
+st.set_page_config(page_title='PWS Exoplaneten', layout='wide')
 # Lichte resultaatvakken en donkere, leesbare cijfers.
 st.markdown('''<style>
 .block-container {max-width:1150px; padding-top:2rem;}

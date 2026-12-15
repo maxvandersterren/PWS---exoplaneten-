@@ -129,27 +129,250 @@
             <section class="kaart">
                 <h3>Zwaartekracht</h3>
 
-                <!-- Voeg hier later de resultaten toe -->
+<p>
+Bij dit onderzoek hebben we gekeken naar de invloed van de planeetmassa en planeetstraal op de zwaartekracht en ontsnappingssnelheid.
+Om de zwaartekrachtversnelling van een planeet te berekenen, gebruiken we de formule:
+<br><br>
+g = (G x M) / R²
+<br><br>
+Hierbij is:
+<br>
+- g = de zwaartekrachtversnelling in m/s².<br>
+- G = de gravitatieconstante.<br>
+- M = de planeetmassa in kilogram.<br>
+- R = de planeetstraal in meter.<br>
+Met de massa en straal van Mars, Venus, de aarde en Jupiter hebben we de zwaartekracht berekend.<br><br>
+Tabel 7. Massa, straal en zwaartekracht van verschillende planeten. </p>
+<div class="tabel-container"><table>
+    <tr>
+        <th>Planeet</th>
+        <th>Massa (kg)</th>
+        <th>Gemiddelde straal (km)</th>
+        <th>Zwaartekracht (m/s²)</th>
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>6,42 x 10²³</td>
+        <td>3389,5</td>
+        <td>3,73</td>
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>4,87 x 10²⁴</td>
+        <td>6051,8</td>
+        <td>8,87</td>
+    </tr>
+    <tr>
+        <td>Aarde</td>
+        <td>5,97 x 10²⁴</td>
+        <td>6371,0</td>
+        <td>9,82</td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>1,90 x 10²⁷</td>
+        <td>69911</td>
+        <td>25,92</td>
+    </tr>
+</table></div>
+<p>
+Bron: massa's en gemiddelde stralen van NASA/JPL. De zwaartekracht is berekend met de formule uit het theoretisch kader. Jupiter heeft geen vast oppervlak.
+<br><br>
+Uit tabel 7 blijkt dat Mars met 3,73 m/s² de laagste zwaartekracht heeft. Venus heeft een zwaartekracht van 8,87 m/s² en de aarde ongeveer 9,82 m/s².
+Jupiter heeft met ongeveer 25,92 m/s² de hoogste berekende zwaartekracht.
+<br><br>
+Voorbeeldberekening voor de aarde
+Voor de aarde gebruiken we:<br>
 
-                <!-- Voeg hier later de grafiek toe -->
+- M = 5,97217 x 10²⁴ kg<br>
+- R = 6,371 x 10⁶ m<br>
+- G = 6,67430 x 10⁻¹¹ Nm²/kg²<br>
+Invullen geeft:<br>
+g = (6,67430 x 10⁻¹¹ x 5,97217 x 10²⁴) / (6,371 x 10⁶)²<br>
+Hieruit volgt:<br>
+g ≈ 9,82 m/s²<br>
+Deze waarde ligt dicht bij de bekende zwaartekrachtversnelling van de aarde van ongeveer 9,81 m/s². <br><br>
+Figuur 9. Vergelijking van de zwaartekracht op Mars, Venus, de aarde en Jupiter.</P>
+<figure class="grafiek">
+                     <img src="Afbeelding5.png" alt="Vergelijking van de zwaartekracht op Mars, Venus, de aarde en Jupiter">
+
+                        <figcaption>
+                            Figuur 9: Vergelijking van de zwaartekracht op Mars, Venus, de aarde en Jupiter
+                        </figcaption>
+</figure> 
+<p>De grafiek laat zien dat de zwaartekracht sterk verschilt tussen de planeten. Deze verschillen worden bepaald door zowel de massa als de straal.
+</p>
 
             </section>
 
             <section class="kaart">
                 <h3>Ontsnappingssnelheid</h3>
+  <p>             
+Naast de zwaartekracht hebben we onderzocht hoe de ontsnappingssnelheid verschilt tussen de planeten.
+De ontsnappingssnelheid is de minimale snelheid die een voorwerp nodig heeft om zonder verdere aandrijving aan de zwaartekracht van een planeet te ontsnappen.
+Deze snelheid is belangrijk voor atmosfeerbehoud. Bij een hogere ontsnappingssnelheid hebben gasdeeltjes meer bewegingsenergie nodig om aan de zwaartekracht te ontsnappen.
+De ontsnappingssnelheid wordt berekend met:<br><br>
+v = (2 x G x M / R)^1/2<br>
+Hierbij is:<br>
 
-                <!-- Voeg hier later de resultaten toe -->
+- v = de ontsnappingssnelheid in m/s.<br>
+- G = de gravitatieconstante.<br>
+- M = de planeetmassa in kilogram.<br>
+- R = de planeetstraal in meter.<br>
+Tabel 8. Ontsnappingssnelheid van verschillende planeten.</p>
+<div class="tabel-container"><table>
+    <tr>
+        <th>Planeet</th>
+        <th>Ontsnappingssnelheid (km/s)</th>
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>5,03</td>
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>10,36</td>
+    </tr>
+    <tr>
+        <td>Aarde</td>
+        <td>11,19</td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>60,20</td>
+    </tr>
+</table></div>
+<p>
+Bron: berekend met massa- en straalgegevens van NASA/JPL. <br><br>
+Uit tabel 8 blijkt dat Mars met 5,03 km/s de laagste ontsnappingssnelheid heeft.
+Venus en de aarde liggen relatief dicht bij elkaar, met respectievelijk 10,36 en 11,19 km/s.
+Jupiter heeft met 60,20 km/s een veel hogere ontsnappingssnelheid dan de andere onderzochte planeten.
+<br><br>
+Voorbeeldberekening voor de aarde<br>
+Voor de aarde gebruiken we:<br>
+v = (2 x G x M / R)^1/2<br>
+Invullen geeft:<br>
+v = [(2 x 6,67430 x 10⁻¹¹ x 5,97217 x 10²⁴) / (6,371 x 10⁶)]^1/2<br>
+Hieruit volgt:<br><br>
+v ≈ 11186 m/s
+Omgerekend naar kilometer per seconde:<br>
+v ≈ 11,19 km/s<br>
+Dit komt overeen met de bekende ontsnappingssnelheid van de aarde.
+Figuur 10. Vergelijking van de ontsnappingssnelheid op Mars, Venus, de aarde en Jupiter.
+</p>
+<figure class="grafiek">
+                     <img src="Afbeelding6.png" alt="Vergelijking van de ontsnappingssnelheid op Mars, Venus, de aarde en Jupiter">
 
-                <!-- Voeg hier later de grafiek toe -->
+                        <figcaption>
+                            Figuur 10: Vergelijking van de ontsnappingssnelheid op Mars, Venus, de aarde en Jupiter
+                        </figcaption>
+</figure> 
+<p>De grafiek laat zien dat Jupiter een veel hogere ontsnappingssnelheid heeft dan de andere planeten.
+Mars heeft juist een relatief lage ontsnappingssnelheid, wat relevant is voor het vermogen om atmosferische gassen vast te houden.
+</p>
+               
 
             </section>
 
             <section class="kaart">
                 <h3>Analyse van de resultaten</h3>
 
-                <!-- Voeg hier later de analyse toe -->
+                <p>
+Uit de berekeningen blijkt dat de massa en straal van een planeet een belangrijke invloed hebben op de zwaartekracht en ontsnappingssnelheid.<br><br>
 
-            </section>
+Verband tussen planeetmassa en zwaartekracht<br>
+
+Volgens de formule voor de zwaartekracht geldt:<br><br>
+
+g = (G x M) / R²<br><br>
+
+Wanneer de straal constant blijft, is de zwaartekracht recht evenredig met de massa.
+
+Dit betekent dat een verdubbeling van de planeetmassa bij dezelfde straal ook voor een verdubbeling van de zwaartekracht zorgt.
+
+Bij een gelijkblijvende massa zorgt een grotere straal juist voor een lagere zwaartekracht.
+
+Omdat de straal in het kwadraat voorkomt, wordt de zwaartekracht vier keer zo klein wanneer de straal verdubbelt.
+
+Dit verklaart waarom we bij het vergelijken van planeten niet alleen naar de massa kunnen kijken.<br><br>
+
+Verband tussen planeetmassa en ontsnappingssnelheid<br>
+
+Voor de ontsnappingssnelheid geldt:<br><br>
+
+v = (2 x G x M / R)^1/2<br><br>
+
+Wanneer de straal constant blijft, is de ontsnappingssnelheid evenredig met de vierkantswortel van de massa.<br>
+
+v ∝ M^1/2<br>
+
+Wanneer de massa wordt verdubbeld, wordt de ontsnappingssnelheid vermenigvuldigd met:<br>
+
+2^0,5 ≈ 1,414<br>
+
+De ontsnappingssnelheid neemt dan met ongeveer 41,4% toe. Dit is minder sterk dan de toename van de zwaartekracht.
+
+Om dit verband verder te onderzoeken, hebben we de massa veranderd terwijl de straal constant bleef op één aardstraal.<br><br>
+
+Tabel 9. Invloed van de planeetmassa op de zwaartekracht en ontsnappingssnelheid bij een constante straal van één aardstraal.
+                </p>
+<div class="tabel-container"><table>
+    <tr>
+        <th>Planeetmassa (aardmassa's)</th>
+        <th>Zwaartekracht (m/s²)</th>
+        <th>Ontsnappingssnelheid (km/s)</th>
+    </tr>
+    <tr>
+        <td>0,5</td>
+        <td>4,91</td>
+        <td>7,91</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>9,82</td>
+        <td>11,19</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>19,64</td>
+        <td>15,83</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>49,10</td>
+        <td>25,02</td>
+    </tr>
+    <tr>
+        <td>10,0</td>
+        <td>98,20</td>
+        <td>35,39</td>
+    </tr>
+</table></div> <p>
+*Dit zijn theoretische berekeningen waarbij alleen de massa verandert. De straal blijft constant en de waarden stellen geen bestaande planeten voor.*
+<br><br>
+Uit tabel 9 blijkt dat de zwaartekracht recht evenredig toeneemt met de massa, terwijl de ontsnappingssnelheid minder sterk stijgt.
+
+Bij een verdubbeling van één naar twee aardmassa's verdubbelt de zwaartekracht van 9,82 naar 19,64 m/s².
+
+De ontsnappingssnelheid neemt in dezelfde situatie toe van 11,19 naar 15,83 km/s.
+
+Dit komt overeen met de natuurkundige verbanden uit het theoretisch kader.
+<br><br>
+Betekenis voor het behoud van een atmosfeer<br>
+
+De ontsnappingssnelheid is belangrijk voor het vermogen van een planeet om atmosferische gassen vast te houden.
+
+Bij een hogere ontsnappingssnelheid hebben gasdeeltjes meer energie nodig om aan de zwaartekracht te ontsnappen. <br><br>
+
+Een hogere ontsnappingssnelheid betekent echter niet automatisch dat een planeet haar atmosfeer behoudt.
+
+Atmosferisch verlies hangt ook af van de temperatuur, de massa van gasdeeltjes en de invloed van de ster.
+
+Mars heeft bijvoorbeeld een relatief lage ontsnappingssnelheid en een dunne atmosfeer. Venus heeft een ontsnappingssnelheid die dicht bij die van de aarde ligt, maar beschikt over een veel dichtere atmosfeer.
+
+Hieruit blijkt dat de planeetmassa en ontsnappingssnelheid belangrijk zijn voor atmosfeerbehoud, maar dat ook andere eigenschappen een rol spelen.
+            </p>
+</section>
 
         </div>
     </section>
